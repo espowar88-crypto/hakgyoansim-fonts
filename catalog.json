@@ -1,0 +1,858 @@
+[
+ {
+  "name": "가을소풍",
+  "role": "손글씨-개성",
+  "files": [
+   "HakgyoansimGaeulsopungB.ttf",
+   "HakgyoansimGaeulsopungL.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 가을소풍 B",
+   "학교안심 가을소풍 L"
+  ],
+  "note": ""
+ },
+ {
+  "name": "가지롱히",
+  "role": "장식",
+  "files": [
+   "HakgyoansimGajironghiTTF.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 가지롱히 TTF"
+  ],
+  "note": ""
+ },
+ {
+  "name": "곧은제목",
+  "role": "제목-각진",
+  "files": [
+   "HakgyoansimGodeunjemokB.ttf",
+   "HakgyoansimGodeunjemokM.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 곧은제목 B",
+   "학교안심 곧은제목 M"
+  ],
+  "note": ""
+ },
+ {
+  "name": "공룡알",
+  "role": "제목-둥근",
+  "files": [
+   "Hakgyoansim_GongryongalR.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 공룡알 R"
+  ],
+  "note": "ㅇ이 속이 찬 알 모양 → 글자 익히기 차시에 쓰지 않음"
+ },
+ {
+  "name": "구름",
+  "role": "제목-각진",
+  "files": [
+   "HakgyoansimGureumR.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 구름 R"
+  ],
+  "note": ""
+ },
+ {
+  "name": "그림일기",
+  "role": "손글씨-또박",
+  "files": [
+   "Hakgyoansim Geurimilgi TTF R.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 그림일기 TTF R"
+  ],
+  "note": ""
+ },
+ {
+  "name": "꼬꼬마",
+  "role": "손글씨-또박",
+  "files": [
+   "HakgyoansimKkokkomaR.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 꼬꼬마 R"
+  ],
+  "note": "획이 가늘어 44pt 이상"
+ },
+ {
+  "name": "꽈배기",
+  "role": "제목-각진",
+  "files": [
+   "HakgyoansimKkwabaegiR.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 꽈배기 R"
+  ],
+  "note": ""
+ },
+ {
+  "name": "꾸러기",
+  "role": "손글씨-또박",
+  "files": [
+   "HakgyoansimGgooreogiR.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 꾸러기 R"
+  ],
+  "note": "숫자 1 모양이 독특"
+ },
+ {
+  "name": "나들이",
+  "role": "제목-둥근",
+  "files": [
+   "Hakgyoansim Nadeuri TTF B.ttf",
+   "Hakgyoansim Nadeuri TTF L.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 나들이 TTF B",
+   "학교안심 나들이 TTF L"
+  ],
+  "note": ""
+ },
+ {
+  "name": "나무",
+  "role": "제목-각진",
+  "files": [
+   "HakgyoansimNamuL.ttf",
+   "HakgyoansimNamuR.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 나무 L",
+   "학교안심 나무 R"
+  ],
+  "note": ""
+ },
+ {
+  "name": "날개",
+  "role": "손글씨-또박",
+  "files": [
+   "Hakgyoansim_NalgaeR.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 날개 R"
+  ],
+  "note": ""
+ },
+ {
+  "name": "더하기펜",
+  "role": "손글씨-개성",
+  "files": [
+   "HakgyoansimDeohagipenTTF.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 더하기펜 TTF"
+  ],
+  "note": ""
+ },
+ {
+  "name": "덩덩이",
+  "role": "장식",
+  "files": [
+   "HakgyoansimDeongdeongiTTF.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 덩덩이 TTF"
+  ],
+  "note": "외곽선 글자"
+ },
+ {
+  "name": "돋보기",
+  "role": "제목-각진",
+  "files": [
+   "HakgyoansimDotbogiR.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 돋보기 R"
+  ],
+  "note": ""
+ },
+ {
+  "name": "돌담",
+  "role": "손글씨-또박",
+  "files": [
+   "HakgyoansimDoldamB.ttf",
+   "HakgyoansimDoldamL.ttf",
+   "HakgyoansimDoldamM.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 돌담 B",
+   "학교안심 돌담 L",
+   "학교안심 돌담 M"
+  ],
+  "note": ""
+ },
+ {
+  "name": "둥근미소",
+  "role": "제목-둥근",
+  "files": [
+   "Hakgyoansim Dunggeunmiso TTF B.ttf",
+   "Hakgyoansim Dunggeunmiso TTF R.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 둥근미소 TTF B",
+   "학교안심 둥근미소 TTF R"
+  ],
+  "note": ""
+ },
+ {
+  "name": "떡볶이",
+  "role": "제목-둥근",
+  "files": [
+   "Hakgyoansim_TteokbokkiB.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 떡볶이 B"
+  ],
+  "note": ""
+ },
+ {
+  "name": "뜀틀",
+  "role": "제목-각진",
+  "files": [
+   "HakgyoansimTtwimteulR.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 뜀틀 R"
+  ],
+  "note": ""
+ },
+ {
+  "name": "리코더",
+  "role": "제목-각진",
+  "files": [
+   "HakgyoansimRikodeoR.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 리코더 R"
+  ],
+  "note": ""
+ },
+ {
+  "name": "마니또",
+  "role": "제목-둥근",
+  "files": [
+   "Hakgyoansim_ManitoR.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 마니또 R"
+  ],
+  "note": ""
+ },
+ {
+  "name": "마법사",
+  "role": "장식",
+  "files": [
+   "HakgyoansimMabeopsaR.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 마법사 R"
+  ],
+  "note": ""
+ },
+ {
+  "name": "맑은날",
+  "role": "손글씨-또박",
+  "files": [
+   "HakgyoansimMalgeunnalB.ttf",
+   "HakgyoansimMalgeunnalM.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 맑은날 B",
+   "학교안심 맑은날 M"
+  ],
+  "note": ""
+ },
+ {
+  "name": "모험가",
+  "role": "장식",
+  "files": [
+   "HakgyoansimMoheomgaB.ttf",
+   "HakgyoansimMoheomgaR.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 모험가 B",
+   "학교안심 모험가 R"
+  ],
+  "note": ""
+ },
+ {
+  "name": "몽글몽글",
+  "role": "제목-둥근",
+  "files": [
+   "HakgyoansimMonggeulmonggeulR.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 몽글몽글 R"
+  ],
+  "note": ""
+ },
+ {
+  "name": "몽당분필",
+  "role": "손글씨-개성",
+  "files": [
+   "Hakgyoansim_MondangbunfilR.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 몽당분필 R"
+  ],
+  "note": ""
+ },
+ {
+  "name": "물결",
+  "role": "제목-각진",
+  "files": [
+   "HakgyoansimMulgyeolB.ttf",
+   "HakgyoansimMulgyeolR.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 물결 B",
+   "학교안심 물결 R"
+  ],
+  "note": "숫자 모양이 독특 → 수 공부에 쓰지 않음"
+ },
+ {
+  "name": "민들레홀씨",
+  "role": "손글씨-개성",
+  "files": [
+   "Hakgyoansim_MindeulleholssiR.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 민들레홀씨 R"
+  ],
+  "note": ""
+ },
+ {
+  "name": "바른돋움",
+  "role": "본문-돋움바탕",
+  "files": [
+   "HakgyoansimBareondotumB.ttf",
+   "HakgyoansimBareondotumR.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 바른돋움 B",
+   "학교안심 바른돋움 R"
+  ],
+  "note": ""
+ },
+ {
+  "name": "바른바탕",
+  "role": "본문-돋움바탕",
+  "files": [
+   "HakgyoansimBareonbatangB.ttf",
+   "HakgyoansimBareonbatangR.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 바른바탕 B",
+   "학교안심 바른바탕 R"
+  ],
+  "note": ""
+ },
+ {
+  "name": "반달",
+  "role": "본문-돋움바탕",
+  "files": [
+   "Hakgyoansim_BandalL.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 반달 L"
+  ],
+  "note": ""
+ },
+ {
+  "name": "받아쓰기",
+  "role": "제목-둥근",
+  "files": [
+   "Hakgyoansim Badasseugi TTF B.ttf",
+   "Hakgyoansim Badasseugi TTF L.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 받아쓰기 TTF B",
+   "학교안심 받아쓰기 TTF L"
+  ],
+  "note": ""
+ },
+ {
+  "name": "밤하늘",
+  "role": "손글씨-개성",
+  "files": [
+   "HakgyoansimBamhaneulTTF.ttf",
+   "HakgyoansimBamhaneulVTTF.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 밤하늘 TTF",
+   "학교안심 밤하늘 TTF 세로쓰기"
+  ],
+  "note": ""
+ },
+ {
+  "name": "별빛하늘",
+  "role": "장식",
+  "files": [
+   "Hakgyoansim Byeolbichhaneul TTF B.ttf",
+   "Hakgyoansim Byeolbichhaneul TTF L.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 별빛하늘 TTF B",
+   "학교안심 별빛하늘 TTF L"
+  ],
+  "note": "ㅇ이 별 모양"
+ },
+ {
+  "name": "별자리",
+  "role": "제목-둥근",
+  "files": [
+   "Hakgyoansim Byeoljari TTF B.ttf",
+   "Hakgyoansim Byeoljari TTF L.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 별자리 TTF B",
+   "학교안심 별자리 TTF L"
+  ],
+  "note": ""
+ },
+ {
+  "name": "보드마카",
+  "role": "손글씨-또박",
+  "files": [
+   "Hakgyoansim_BoardmarkerR.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 보드마카 R"
+  ],
+  "note": ""
+ },
+ {
+  "name": "봄방학",
+  "role": "손글씨-개성",
+  "files": [
+   "HakgyoansimBombanghakR.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 봄방학 R"
+  ],
+  "note": "ㅇ·ㅁ에 장식 점"
+ },
+ {
+  "name": "분필",
+  "role": "손글씨-또박",
+  "files": [
+   "HakgyoansimBunpilR.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 분필 R"
+  ],
+  "note": ""
+ },
+ {
+  "name": "붓펜",
+  "role": "손글씨-개성",
+  "files": [
+   "HakgyoansimButpenB.ttf",
+   "HakgyoansimButpenL.ttf",
+   "HakgyoansimButpenM.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 붓펜 B",
+   "학교안심 붓펜 L",
+   "학교안심 붓펜 M"
+  ],
+  "note": ""
+ },
+ {
+  "name": "사물함",
+  "role": "제목-각진",
+  "files": [
+   "HakgyoansimSamulhamR.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 사물함 R"
+  ],
+  "note": ""
+ },
+ {
+  "name": "산뜻돋움",
+  "role": "본문-돋움바탕",
+  "files": [
+   "HakgyoansimSantteutdotumL.ttf",
+   "HakgyoansimSantteutdotumM.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 산뜻돋움 L",
+   "학교안심 산뜻돋움 M"
+  ],
+  "note": ""
+ },
+ {
+  "name": "산뜻바탕",
+  "role": "본문-돋움바탕",
+  "files": [
+   "HakgyoansimSantteutbatangL.ttf",
+   "HakgyoansimSantteutbatangM.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 산뜻바탕 L",
+   "학교안심 산뜻바탕 M"
+  ],
+  "note": ""
+ },
+ {
+  "name": "상장",
+  "role": "본문-돋움바탕",
+  "files": [
+   "Hakgyoansim_SangjangR.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 상장 R"
+  ],
+  "note": ""
+ },
+ {
+  "name": "색연필",
+  "role": "손글씨-또박",
+  "files": [
+   "Hakgyoansim_SaekyeonpilR.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 색연필 R"
+  ],
+  "note": "파일이 큼(10MB) PPT 크기 주의"
+ },
+ {
+  "name": "소나기",
+  "role": "제목-둥근",
+  "files": [
+   "HakgyoansimSonagiR.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 소나기 R"
+  ],
+  "note": ""
+ },
+ {
+  "name": "소우주",
+  "role": "본문-돋움바탕",
+  "files": [
+   "HakgyoansimSowoojuTTF-Black.ttf",
+   "HakgyoansimSowoojuTTF-Bold.ttf",
+   "HakgyoansimSowoojuTTF-ExtraBold.ttf",
+   "HakgyoansimSowoojuTTF-ExtraLight.ttf",
+   "HakgyoansimSowoojuTTF-Light.ttf",
+   "HakgyoansimSowoojuTTF-Medium.ttf",
+   "HakgyoansimSowoojuTTF-Regular.ttf",
+   "HakgyoansimSowoojuTTF-SemiBold.ttf",
+   "HakgyoansimSowoojuTTF-Thin.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 소우주 TTF Black",
+   "학교안심 소우주 TTF Bold",
+   "학교안심 소우주 TTF ExtraBold",
+   "학교안심 소우주 TTF ExtraLight",
+   "학교안심 소우주 TTF Light",
+   "학교안심 소우주 TTF Medium",
+   "학교안심 소우주 TTF Regular",
+   "학교안심 소우주 TTF SemiBold",
+   "학교안심 소우주 TTF Thin"
+  ],
+  "note": ""
+ },
+ {
+  "name": "수수깡",
+  "role": "손글씨-또박",
+  "files": [
+   "Hakgyoansim_SusukkangL.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 수수깡 L"
+  ],
+  "note": ""
+ },
+ {
+  "name": "스케치북",
+  "role": "제목-둥근",
+  "files": [
+   "Hakgyoansim_SketchbookR.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 스케치북 R"
+  ],
+  "note": ""
+ },
+ {
+  "name": "시간표",
+  "role": "제목-둥근",
+  "files": [
+   "Hakgyoansim_SiganpyoR.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 시간표 R"
+  ],
+  "note": ""
+ },
+ {
+  "name": "알림장",
+  "role": "본문-돋움바탕",
+  "files": [
+   "Hakgyoansim Allimjang TTF B.ttf",
+   "Hakgyoansim Allimjang TTF R.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 알림장 TTF B",
+   "학교안심 알림장 TTF R"
+  ],
+  "note": ""
+ },
+ {
+  "name": "어항꾸미기",
+  "role": "제목-둥근",
+  "files": [
+   "Hakgyoansim_EohangkkumigiB.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 어항꾸미기 B"
+  ],
+  "note": ""
+ },
+ {
+  "name": "엣지",
+  "role": "제목-각진",
+  "files": [
+   "HakgyoansimEdgeTTF.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 엣지 TTF"
+  ],
+  "note": ""
+ },
+ {
+  "name": "여행",
+  "role": "제목-각진",
+  "files": [
+   "HakgyoansimYeohaengR.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 여행 R"
+  ],
+  "note": ""
+ },
+ {
+  "name": "오묘미",
+  "role": "장식",
+  "files": [
+   "HakgyoansimOmyomiTTF.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 오묘미 TTF"
+  ],
+  "note": ""
+ },
+ {
+  "name": "오카리나",
+  "role": "손글씨-개성",
+  "files": [
+   "Hakgyoansim_OcarinaR.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 오카리나 R"
+  ],
+  "note": ""
+ },
+ {
+  "name": "우산",
+  "role": "손글씨-개성",
+  "files": [
+   "HakgyoansimUsanR.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 우산 R"
+  ],
+  "note": ""
+ },
+ {
+  "name": "우주",
+  "role": "본문-돋움바탕",
+  "files": [
+   "HakgyoansimWoojuR.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 우주 R"
+  ],
+  "note": ""
+ },
+ {
+  "name": "운동장",
+  "role": "제목-각진",
+  "files": [
+   "HakgyoansimUndongjangL.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 운동장 L"
+  ],
+  "note": "숫자 2·3 모양이 독특 → 수 공부에 쓰지 않음"
+ },
+ {
+  "name": "은하수",
+  "role": "손글씨-개성",
+  "files": [
+   "HakgyoansimEunhasuR.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 은하수 R"
+  ],
+  "note": ""
+ },
+ {
+  "name": "이어달리기",
+  "role": "손글씨-또박",
+  "files": [
+   "Hakgyoansim_YieodalligiL.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 이어달리기 L"
+  ],
+  "note": ""
+ },
+ {
+  "name": "자연",
+  "role": "손글씨-개성",
+  "files": [
+   "Hakgyoansim_JayeonR.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 자연 R"
+  ],
+  "note": ""
+ },
+ {
+  "name": "자유시간",
+  "role": "손글씨-또박",
+  "files": [
+   "Hakgyoansim_JayusiganR.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 자유시간 R"
+  ],
+  "note": ""
+ },
+ {
+  "name": "점심시간",
+  "role": "장식",
+  "files": [
+   "HakgyoansimJeomsimsiganB.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 점심시간 B"
+  ],
+  "note": ""
+ },
+ {
+  "name": "지우개",
+  "role": "제목-각진",
+  "files": [
+   "HakgyoansimJiugaeR.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 지우개 R"
+  ],
+  "note": ""
+ },
+ {
+  "name": "책갈피",
+  "role": "손글씨-또박",
+  "files": [
+   "Hakgyoansim_ChaekgalpiR.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 책갈피 R"
+  ],
+  "note": ""
+ },
+ {
+  "name": "출석부",
+  "role": "제목-각진",
+  "files": [
+   "Hakgyoansim Chulseokbu TTF B.ttf",
+   "Hakgyoansim Chulseokbu TTF L.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 출석부 TTF B",
+   "학교안심 출석부 TTF L"
+  ],
+  "note": ""
+ },
+ {
+  "name": "칠판지우개",
+  "role": "손글씨-개성",
+  "files": [
+   "Hakgyoansim Chilpanjiugae TTF B.ttf",
+   "Hakgyoansim Chilpanjiugae TTF L.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 칠판지우개 TTF B",
+   "학교안심 칠판지우개 TTF L"
+  ],
+  "note": ""
+ },
+ {
+  "name": "콧수염",
+  "role": "제목-각진",
+  "files": [
+   "HakgyoansimKossuyeomR.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 콧수염 R"
+  ],
+  "note": ""
+ },
+ {
+  "name": "키다리풍선",
+  "role": "장식",
+  "files": [
+   "Hakgyoansim_KidaripungseonL.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 키다리풍선 L"
+  ],
+  "note": ""
+ },
+ {
+  "name": "투호",
+  "role": "제목-둥근",
+  "files": [
+   "HakgyoansimTuhoR.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 투호 R"
+  ],
+  "note": ""
+ },
+ {
+  "name": "퍼즐",
+  "role": "제목-각진",
+  "files": [
+   "Hakgyoansim Puzzle TTF Black.ttf",
+   "Hakgyoansim Puzzle TTF Outline.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 퍼즐 TTF Black",
+   "학교안심 퍼즐 TTF Outline"
+  ],
+  "note": "Black은 제목, Outline은 색칠용"
+ },
+ {
+  "name": "포스터",
+  "role": "제목-각진",
+  "files": [
+   "Hakgyoansim_PosterB.ttf"
+  ],
+  "ppt_font_names": [
+   "학교안심 포스터 B"
+  ],
+  "note": ""
+ }
+]
